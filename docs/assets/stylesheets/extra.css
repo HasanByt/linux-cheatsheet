@@ -1,0 +1,51 @@
+:root {
+  --md-primary-fg-color: #3f51b5;
+  --md-accent-fg-color: #00bcd4;
+}
+
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding-bottom: .25rem;
+}
+
+.md-typeset code {
+  border-radius: 6px;
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 16px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0,0,0,.18);
+}
+
+.command-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 18px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background: var(--md-code-bg-color);
+}
+
+.command-card h3 {
+  margin-top: 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: .15rem .45rem;
+  border-radius: 999px;
+  background: var(--md-accent-fg-color);
+  color: white;
+  font-size: .7rem;
+  font-weight: 700;
+}
